@@ -10,5 +10,5 @@
 
 * _Karl Zweig_ : [About Stefan Zweig : wiki](https://fr.wikipedia.org/wiki/Stefan_Zweig)
   * Amok, ou le Fou de Malaisie, suivi de 
-  * Lettre d'une inconnue traduits par Alzir Hella et Olivier Bournac, préface de Romain Rolland, Paris, Stock, Delamain et Boutelleau, 1927 (notice BnF no FRBNF31693754)
+  * Lettre d'une inconnue traduits par Alzir Hella et Olivier Bournac, préface de Romain Rolland, Paris, Stock, Delamain et Boutelleau, 1927
   * Le Joueur d’échecs, ou parfois Nouvelle du jeu d’échecs (en allemand Schachnovelle), est une nouvelle de Stefan Zweig, publiée à titre posthume en 1943.
