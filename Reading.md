@@ -2,7 +2,7 @@
 
 **Novel reading 2017**
 
-* _Sir Arthur Conan Doyle_ : [About Stefan Zweig : wiki](https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle)
+* _Sir Arthur Conan Doyle_ : [About Arthur Conan Doyle : wiki](https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle)
   * Une étude en rouge (A Study in Scarlet, 1887) 
 
 
